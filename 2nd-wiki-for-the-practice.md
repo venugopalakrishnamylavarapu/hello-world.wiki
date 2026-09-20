@@ -1,1 +1,1 @@
-this is the 3rd wiki(intentionally keeping it wrong as it is the 2nd one)
+(this file has been edited by me because i want to test the wiki edit option) this is the 2nd wiki for practice.
